@@ -1,0 +1,6 @@
+@HydrationAngular_HostAddress = http://localhost:5267
+
+GET {{HydrationAngular_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
